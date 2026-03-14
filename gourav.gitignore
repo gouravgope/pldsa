@@ -1,0 +1,1 @@
+Gitignore is a file used to specify which files and directories should be ignored by version control systems like Git. It helps to prevent sensitive information, build artifacts, and other unnecessary files from being committed to the repository.
